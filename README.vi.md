@@ -1,4 +1,11 @@
-# Weikav Lucky65 V2 — Custom Fixed Firmware (67-LED, Tri-Mode, VIA)
+# Weikav Lucky65 V2 — Firmware cộng đồng đã sửa lỗi (67-LED, Tri-Mode, VIA)
+
+[🇬🇧 English](README.md) | 🇻🇳 Tiếng Việt
+
+**Lý do ra đời:** firmware mới của hãng không còn được sửa lỗi nữa, nên dự án này tự vá các lỗi đã biết.
+
+> [!WARNING]
+> **Chức năng Bluetooth chưa được test nhiều.** Ghép đôi, kết nối lại, chuyển kênh, ngủ/đánh thức, hiển thị pin qua Bluetooth mới chỉ test hạn chế. USB và 2.4GHz được test kỹ hơn. Nếu gặp lỗi, hãy báo lại.
 
 Firmware QMK tùy chỉnh cho bàn phím cơ **Weikav Lucky65 V2** (bản PCB **67 LED ANSI**, không split-space), xây dựng từ cây mã nguồn QMK WB32 kèm thư viện không dây gốc `lib_bts.a` (`v2.8.2`). Bản firmware giữ nguyên đầy đủ **3 chế độ kết nối (USB / Bluetooth 1–3 / 2.4GHz)**, hỗ trợ **VIA v3** và nạp trực tiếp qua cổng USB-C bằng **WB32 DFU** (không cần mạch nạp SWD).
 
