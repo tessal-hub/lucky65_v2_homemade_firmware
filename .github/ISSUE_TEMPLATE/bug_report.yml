@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a problem with the firmware
+labels: [bug]
+body:
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Connection mode
+      options: [USB, Bluetooth 1, Bluetooth 2, Bluetooth 3, 2.4GHz]
+    validations: {required: true}
+  - type: input
+    id: os
+    attributes:
+      label: Host OS / device (e.g. Windows 11, Android 14)
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: Firmware version
+      placeholder: v3
+    validations: {required: true}
+  - type: dropdown
+    id: pcb
+    attributes:
+      label: PCB variant
+      options: [67 LED, 69 LED (split space), Not sure]
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? Steps to reproduce
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
