@@ -43,7 +43,7 @@ Unofficial QMK firmware for the **Weikav Lucky65 V2** (**67-LED ANSI** PCB, non-
 
 **Enter DFU:** switch to USB mode, unplug the cable, hold `Esc`, plug in USB-C, hold ~2 s. The device appears as `342D:DFA0`. (Otherwise use the physical reset button on the PCB.)
 
-**Windows (QMK Toolbox):** install drivers (Tools → Install Drivers, or Zadig → WinUSB for `342D:DFA0`), open the `.bin`, click Flash.
+**Recommended — QMK Toolbox (Windows):** install [QMK Toolbox](https://github.com/qmk/qmk_toolbox/releases), install the drivers (Tools → Install Drivers, or Zadig → WinUSB for `342D:DFA0`), open `lucky65v2_67led_v3_via.bin`, and click **Flash**.
 
 **CLI (Windows / Linux):**
 ```bash
@@ -83,18 +83,6 @@ Use a Chromium browser → [usevia.app](https://usevia.app) → Settings → ena
 | `Fn + ↑↓ / ←→` | Brightness / speed | |
 
 Blink codes: 500 ms = reconnecting, 200 ms = pairing, solid 2 s = connected, double blink = already in this mode. LCtrl LED: blue = charging, red blink = battery ≤ 30%.
-
-## Build from source
-
-```bash
-sudo apt install -y git make gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi python3-pip
-pip3 install --user qmk
-git clone https://github.com/gskycraig/QMK_Lucky65.git && cd QMK_Lucky65
-git apply /path/to/lucky65v2_67led_v3.patch
-qmk clean
-make -j$(nproc) lucky65v2_:via || true
-qmk compile -kb lucky65v2_ -km via -j $(nproc)
-```
 
 ## Troubleshooting
 
