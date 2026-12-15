@@ -54,7 +54,7 @@ Firmware QMK tùy chỉnh cho bàn phím cơ **Weikav Lucky65 V2** (bản PCB **
 
 ### Cách 1: Dùng QMK Toolbox (Giao diện đồ họa — Khuyên dùng)
 
-1. Tải và cài đặt **QMK Toolbox** bản mới nhất từ [https://github.com/qmk/qmk\_toolbox/releases](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fqmk%2Fqmk_toolbox%2Freleases).
+1. Tải và cài đặt **QMK Toolbox** bản mới nhất từ [trang phát hành QMK Toolbox](https://github.com/qmk/qmk_toolbox/releases).
 2. Khi mở QMK Toolbox lần đầu, đồng ý cài đặt driver đi kèm (hoặc vào menu **Tools → Install Drivers**).
 3. Đưa bàn phím vào chế độ **WB32 DFU** (giữ `Esc` khi cắm cáp). Khung log của QMK Toolbox sẽ hiện dòng:
    ```text
